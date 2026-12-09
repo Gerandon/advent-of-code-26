@@ -17,7 +17,5 @@ export function fetchInput(url: string) {
         "method": "GET",
         "mode": "cors",
         "credentials": "include"
-    }).then((resp) => resp.text())).pipe(
-        map((input) => input.split('\n').map((act) => +act)),
-    );
+    }).then((resp) => resp.text()));
 }

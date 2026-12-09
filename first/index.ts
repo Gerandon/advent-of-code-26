@@ -1,4 +1,4 @@
-import { first} from "rxjs";
+import {first, map} from "rxjs";
 import {fetchInput} from "../utils";
 import { sortBy } from 'lodash';
 
@@ -36,7 +36,9 @@ class First {
 
     private getInput() {
         //return of(this.example);
-        return fetchInput('https://adventofcode.com/2026/day/1/input');
+        return fetchInput('https://adventofcode.com/2026/day/1/input').pipe(
+            map((input) => input.split('\n').map((act) => +act)),
+        );
     }
 }
 new First();
