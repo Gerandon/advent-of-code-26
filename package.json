@@ -6,6 +6,7 @@
   "scripts": {
     "run:first": "npx tsx watch --env-file=.env first/index.ts",
     "run:second": "npx tsx watch --env-file=.env second/index.ts",
+    "run:third": "npx tsx watch --env-file=.env third/index.ts",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [],
